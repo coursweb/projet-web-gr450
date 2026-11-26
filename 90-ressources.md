@@ -8,14 +8,15 @@ Quelques ressources d'apprentissage :
 
 - Des [support de cours](https://cours-web.ch/) sur les outils numériques
 
-- https://fontes.eracom.ch/
+- [https://fontes.eracom.ch/](https://fontes.eracom.ch/)
+- https://specimens.eracom.ch/(https://specimens.eracom.ch/)
 
-- https://specimens.eracom.ch/
+## Figma
 
-- https://designbriefs.ch/
+- [Team Figma GR450](https://www.figma.com/files/team/1672230840702576155/)
+- [Support de cours Figma](https://cours-web.ch/figma/)
 
-Sur Figma: 
+## Sur Framer: 
 
-Sur Readymag: [Astuces Readymag](https://www.figma.com/deck/2YjydDuvM4qfuN2X1shE0O/Astuces-Readymag?node-id=1-42&t=JztwgvZvGKmmIDnM-1) par les ID451.
-
-Astuces Readymag
+- [Astuces Framer](https://cours-web.ch/framer/)
+- [Outil pour copier-coller](https://cours-web.ch/framer-copypasta/) entre élèves.
