@@ -14,6 +14,10 @@ Pour présenter sur le web le travail d'illustration réalisé, un site web est 
 
 Outil utilisé: [Framer](https://framer.com/)
 
+## Résultat final
+
+Le site final: [sig-accueil.framer.website](https://sig-accueil.framer.website/)
+
 ## Planning
 
 - **29 octobre:** chaque élève fait une proposition d'un design pour l'une des quatre pages. Familiarisation avec Framer.
