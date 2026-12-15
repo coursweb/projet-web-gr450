@@ -6,23 +6,23 @@ Nous travaillerons en projets, sur des durées de 2 à 4 semaines.
 
 ## Projets prévus
 
-### Portfolio Factory
+### 1) Portfolio Factory
 
 Produire des maquettes visuelles pour des portfolios web.
 
 Ces maquettes seront ensuite développées (avec WordPress) par des élèves des classes ID432 et ID441, dans la suite de ce semestre. Cela permettra de les utiliser pour créer un portfolio personnel facilement. Ces modèles seront disponibles pour les élèves Eracom.
 
-Détail du projet: [Portfolio Factory](portfolio-factory.html).
+👉 Détail du projet: [Portfolio Factory](portfolio-factory.html).
 
-### Traditions vivantes suisses  
+### 2) Traditions vivantes suisses  
 
-un projet qui s'inscrit dans la thématique des Portes Ouvertes 2026.
+Un projet qui s'inscrit dans la thématique des Portes Ouvertes 2026.
 
-Détail du projet: [Traditions vivantes](traditions-vivantes.html).
+👉 Détail du projet: [Traditions vivantes](traditions-vivantes.html).
 
-### Climate Zine
+### 3) Climate Zine
 
-Détail du projet: [Traditions vivantes](climate-zine.html).
+👉 Détail du projet: [Traditions vivantes](climate-zine.html).
 
 Après les événements météorologiques de l'été 2026, beaucoup souhaitent agir en faveur du climat. Ce projet propose de réaliser un petit magazine d'activisme citoyen au format print et web.
 
