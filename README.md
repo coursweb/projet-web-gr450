@@ -22,7 +22,7 @@ Un projet qui s'inscrit dans la thématique des Portes Ouvertes 2026.
 
 ### 3) Climate Zine
 
-👉 Détail du projet: [Traditions vivantes](climate-zine.html).
+👉 Détail du projet: [Climate Zine](climate-zine.html).
 
 Après les événements météorologiques de l'été 2026, beaucoup souhaitent agir en faveur du climat. Ce projet propose de réaliser un petit magazine d'activisme citoyen au format print et web.
 
