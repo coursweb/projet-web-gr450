@@ -22,13 +22,8 @@ Détail du projet: [Traditions vivantes](traditions-vivantes.html).
 
 ### Climate Zine
 
-Après les événements météorologiques de l'été 2026, beaucoup souhaitent agir en faveur du climat. Ce projet propose de réaliser un petit magazine d'activisme citoyen au format print et web. Inspiré du *[Whole Earth Catalog](https://fr.wikipedia.org/wiki/Whole_Earth_Catalog)* (magazine de contre-culture américain sorti en 1968), ce "zine" contient: 
+Détail du projet: [Traditions vivantes](climate-zine.html).
 
-* des listes d'organisations et associations actives en suisse romande
-* un agenda des prochains événements (manifestations, rencontres, débats, conférences, actions...)
-* des ressources pour s'informer
-* des compte-rendus
-* peut-être même des interviews ou petits articles
-* etc. 
+Après les événements météorologiques de l'été 2026, beaucoup souhaitent agir en faveur du climat. Ce projet propose de réaliser un petit magazine d'activisme citoyen au format print et web.
 
 Le format papier sera un "zine" format A5, facile à reproduire et diffuser. Le format web sera un site léger, simple et peu gourmand en ressources. Le travail est réalisé par l'ensemble de la classe.
