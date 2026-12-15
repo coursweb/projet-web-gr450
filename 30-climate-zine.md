@@ -28,6 +28,7 @@ Approche choisie : **Framer**, avec une mise en page ***responsive*** qui foncti
 - Site : [climate-zine.framer.website](https://climate-zine.framer.website/)
 - Nom des pages : `cz-nomdusujet` (p. ex. `cz-scarabee`)
 - Liste des pages : [document Excel](https://eduvaud.sharepoint.com/:x:/s/ERACOM_2627_GR450_Teams/cQoKexktC68bR6I6JUkIkMnmEgUBX18FrdiySVZJ8Mumt_U9rA)
+- Utilitaire pour assembler les 16 sites en un PDF: [https://github.com/coursweb/climate-zine](https://github.com/coursweb/climate-zine)
 
 ## Critères d'évaluation
  
