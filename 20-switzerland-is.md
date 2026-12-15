@@ -18,6 +18,8 @@ Outil utilisé: [Framer](https://framer.com/)
 
 Le site final: [sig-accueil.framer.website](https://sig-accueil.framer.website/)
 
+![](img/site-switzerland-is.webp)
+
 ## Planning
 
 - **29 octobre:** chaque élève fait une proposition d'un design pour l'une des quatre pages. Familiarisation avec Framer.
