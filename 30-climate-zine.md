@@ -30,6 +30,15 @@ Approche choisie : **Framer**, avec une mise en page ***responsive*** qui foncti
 - Liste des pages : [document Excel](https://eduvaud.sharepoint.com/:x:/s/ERACOM_2627_GR450_Teams/cQoKexktC68bR6I6JUkIkMnmEgUBX18FrdiySVZJ8Mumt_U9rA)
 - Utilitaire pour assembler les 16 sites en un PDF: [https://github.com/coursweb/climate-zine](https://github.com/coursweb/climate-zine)
 
+### Contraintes à respecter
+
+* Dans chaque site Framer : **Site Settings → General → Custom Code → End of `<body>` tag** :
+   ```html
+   <script src="https://cours-web.ch/climate-zine/bouton.js" defer></script>
+   ```
+* Dans chaque site Framer, nommer **zine** (panneau Layers) le cadre qui contient l'article. Seul ce cadre est imprimé : menus, pieds de page, etc. sont ignorés. À défaut, tout le contenu de la page est pris.
+* Pour une image sur toute une **double page**, placer dans le cadre **zine** un cadre nommé **zine-double** qui contient l'image (image ou cadre avec un remplissage image). Elle occupe deux pages A5 en vis-à-vis (gauche puis droite), sans marge ; l'image est rognée au format 296 × 210 mm. Prévoir une image d'au moins 3500 px de large. Seule la première image du cadre est utilisée.
+
 ## Critères d'évaluation
  
 ### 1. 🛠️ Apprentissage technique – 40 %
