@@ -9,7 +9,7 @@ Quelques ressources d'apprentissage :
 - Des [support de cours](https://cours-web.ch/) sur les outils numériques
 
 - [https://fontes.eracom.ch/](https://fontes.eracom.ch/)
-- https://specimens.eracom.ch/(https://specimens.eracom.ch/)
+- [https://specimens.eracom.ch/](https://specimens.eracom.ch/)
 
 ## Figma
 
