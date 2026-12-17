@@ -41,14 +41,8 @@ Approche choisie : **Framer**, avec une mise en page ***responsive*** qui foncti
 
 ## Critères d'évaluation
  
-### 1. 🛠️ Apprentissage technique – 40 %
+**1. 🛠️ Apprentissage technique – 40 %** : Expérimente, teste, apprend de nouvelles méthodes et manières de faire. Accepte de faire des erreurs. Se confronte aux outils et développe son savoir-faire.
  
-Expérimente, teste, apprend de nouvelles méthodes et manières de faire. Accepte de faire des erreurs. Se confronte aux outils et développe son savoir-faire.
+**2. 🖼️ Travail visuel – 40 %** : Recherches, tentatives, explorations visuelles riches et diversifiées. Développe son univers visuel et son vocabulaire esthétique, sa curiosité pour les couleurs, la typographie, la mise en page, etc.
  
-### 2. 🖼️ Travail visuel – 40 %
- 
-Recherches, tentatives, explorations visuelles riches et diversifiées. Développe son univers visuel et son vocabulaire esthétique, sa curiosité pour les couleurs, la typographie, la mise en page, etc.
- 
-### 3. 💪 Implication – 20 %
- 
-Investissement dans le projet, coordination et communication, attitude proactive. Participe au bon climat de classe par son comportement.
+**3. 💪 Implication – 20 %** : Investissement dans le projet, coordination et communication, attitude proactive. Participe au bon climat de classe par son comportement.
